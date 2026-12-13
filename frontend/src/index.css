@@ -1,0 +1,198 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #20263a;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 7px;
+  padding: 11px 17px;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  margin: 9px 0;
+  border: 1px solid #d8dce8;
+  border-radius: 7px;
+  font-size: 14px;
+}
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #182848, #4b6cb7);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 10px 35px rgba(0,0,0,.15);
+}
+
+.auth-card h1 {
+  text-align: center;
+  color: #3455a4;
+}
+
+.subtitle {
+  text-align: center;
+  color: #777;
+  margin: 12px 0 25px;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.tabs button {
+  flex: 1;
+  background: #edf0f8;
+}
+
+.primary-button {
+  width: 100%;
+  background: #3455a4;
+  color: white;
+  margin-top: 12px;
+}
+
+.primary-button:hover {
+  background: #233f83;
+}
+
+.app header {
+  background: #1d2b53;
+  color: white;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+nav button {
+  background: #344875;
+  color: white;
+}
+
+main {
+  max-width: 1150px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+main > h1 {
+  margin-bottom: 10px;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.search-box button {
+  background: #3455a4;
+  color: white;
+  white-space: nowrap;
+}
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.event-card,
+.booking-card,
+.admin-section {
+  background: white;
+  padding: 23px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,.06);
+}
+
+.event-card h2 {
+  margin: 15px 0;
+}
+
+.event-card p,
+.booking-card p {
+  margin: 12px 0;
+  color: #666;
+}
+
+.category {
+  background: #e7edff;
+  color: #3455a4;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.booking-card {
+  margin: 15px 0;
+}
+
+.cancel-button {
+  background: #d94141;
+  color: white;
+}
+
+.admin-section {
+  max-width: 600px;
+  margin-top: 25px;
+}
+
+.admin-section h2 {
+  margin-bottom: 15px;
+}
+
+.message {
+  color: #3455a4;
+  margin: 15px 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .app header {
+    flex-direction: column;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .search-box {
+    flex-direction: column;
+  }
+
+  .auth-card {
+    padding: 25px;
+  }
+}
